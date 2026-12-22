@@ -1,6 +1,3 @@
-
-    
-  
 """Generate Expressive Profile-compatible cards without changing the original."""
 import base64
 import math
